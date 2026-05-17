@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'components.dart';
 import 'theme.dart';
+import 'students_page.dart';
 
 void main() {
   runApp(const MyApp());
@@ -82,6 +83,18 @@ class _MyHomePageState extends State<MyHomePage> {
                   Navigator.push(
                     context,
                     MaterialPageRoute(builder: (_) => const ComponentsPage()),
+                  );
+                },
+              ),
+              // NOVO ITEM ADICIONADO PARA A SEMANA 12
+              ListTile(
+                leading: const Icon(Icons.person),
+                title: const Text('Alunos'),
+                onTap: () {
+                  Navigator.pop(context); // fecha o drawer
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (_) => const StudentsPage()),
                   );
                 },
               ),
